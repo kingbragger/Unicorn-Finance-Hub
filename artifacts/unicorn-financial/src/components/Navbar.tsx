@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Link, useLocation } from "wouter";
-import { Menu, X, Shield } from "lucide-react";
-import { useAuth } from "@/lib/auth";
+import { Menu, X, Shield, LogIn, UserPlus, LogOut, User } from "lucide-react";
+import { useAuth, useUserAuth } from "@/lib/auth";
 
 const navLinks = [
   { href: "/", label: "Home" },
@@ -14,7 +14,8 @@ const navLinks = [
 export function Navbar() {
   const [open, setOpen] = useState(false);
   const [location] = useLocation();
-  const { isAuthenticated } = useAuth();
+  const { isAuthenticated: isAdminAuthenticated } = useAuth();
+  const { isUserAuthenticated, user, clearUserAuth } = useUserAuth();
 
   return (
     <header className="fixed top-0 left-0 right-0 z-50 bg-[#0a1628]/95 backdrop-blur-sm border-b border-white/10">
@@ -43,23 +44,49 @@ export function Navbar() {
                 {link.label}
               </Link>
             ))}
-            {isAuthenticated ? (
-              <Link
-                href="/admin"
-                className="ml-2 flex items-center gap-1.5 px-4 py-2 rounded-md bg-[#d4a843] text-[#0a1628] text-sm font-semibold hover:bg-[#f0c255] transition-colors"
-              >
-                <Shield className="w-4 h-4" />
-                Dashboard
-              </Link>
-            ) : (
-              <Link
-                href="/admin/login"
-                className="ml-2 flex items-center gap-1.5 px-4 py-2 rounded-md border border-white/20 text-white/70 text-sm font-medium hover:border-white/40 hover:text-white transition-colors"
-              >
-                <Shield className="w-3.5 h-3.5" />
-                Admin
-              </Link>
-            )}
+
+            <div className="flex items-center gap-2 ml-2">
+              {isAdminAuthenticated ? (
+                <Link
+                  href="/admin"
+                  className="flex items-center gap-1.5 px-4 py-2 rounded-md bg-[#d4a843] text-[#0a1628] text-sm font-semibold hover:bg-[#f0c255] transition-colors"
+                >
+                  <Shield className="w-4 h-4" />
+                  Dashboard
+                </Link>
+              ) : isUserAuthenticated ? (
+                <div className="flex items-center gap-2">
+                  <div className="flex items-center gap-1.5 px-3 py-2 rounded-md bg-white/10 text-white text-sm">
+                    <User className="w-4 h-4 text-[#d4a843]" />
+                    <span className="max-w-28 truncate">{user?.name}</span>
+                  </div>
+                  <button
+                    onClick={clearUserAuth}
+                    className="flex items-center gap-1.5 px-3 py-2 rounded-md border border-white/20 text-white/70 text-sm font-medium hover:border-white/40 hover:text-white transition-colors"
+                  >
+                    <LogOut className="w-4 h-4" />
+                    Sign Out
+                  </button>
+                </div>
+              ) : (
+                <div className="flex items-center gap-2">
+                  <Link
+                    href="/login"
+                    className="flex items-center gap-1.5 px-4 py-2 rounded-md border border-white/20 text-white/80 text-sm font-medium hover:border-white/40 hover:text-white transition-colors"
+                  >
+                    <LogIn className="w-3.5 h-3.5" />
+                    Sign In
+                  </Link>
+                  <Link
+                    href="/signup"
+                    className="flex items-center gap-1.5 px-4 py-2 rounded-md bg-[#d4a843] text-[#0a1628] text-sm font-semibold hover:bg-[#f0c255] transition-colors"
+                  >
+                    <UserPlus className="w-3.5 h-3.5" />
+                    Register
+                  </Link>
+                </div>
+              )}
+            </div>
           </nav>
 
           <button
@@ -87,23 +114,45 @@ export function Navbar() {
               {link.label}
             </Link>
           ))}
-          {isAuthenticated ? (
-            <Link
-              href="/admin"
-              onClick={() => setOpen(false)}
-              className="block px-4 py-2.5 rounded-md text-sm font-semibold text-[#0a1628] bg-[#d4a843] text-center"
-            >
-              Admin Dashboard
-            </Link>
-          ) : (
-            <Link
-              href="/admin/login"
-              onClick={() => setOpen(false)}
-              className="block px-4 py-2.5 rounded-md text-sm font-medium text-white/70 border border-white/20 text-center"
-            >
-              Admin Login
-            </Link>
-          )}
+
+          <div className="pt-2 border-t border-white/10 space-y-1">
+            {isAdminAuthenticated ? (
+              <Link
+                href="/admin"
+                onClick={() => setOpen(false)}
+                className="block px-4 py-2.5 rounded-md text-sm font-semibold text-[#0a1628] bg-[#d4a843] text-center"
+              >
+                Admin Dashboard
+              </Link>
+            ) : isUserAuthenticated ? (
+              <>
+                <div className="px-4 py-2 text-white/60 text-sm">Signed in as {user?.name}</div>
+                <button
+                  onClick={() => { clearUserAuth(); setOpen(false); }}
+                  className="block w-full px-4 py-2.5 rounded-md text-sm font-medium text-white/70 border border-white/20 text-center"
+                >
+                  Sign Out
+                </button>
+              </>
+            ) : (
+              <>
+                <Link
+                  href="/login"
+                  onClick={() => setOpen(false)}
+                  className="block px-4 py-2.5 rounded-md text-sm font-medium text-white/70 border border-white/20 text-center"
+                >
+                  Sign In
+                </Link>
+                <Link
+                  href="/signup"
+                  onClick={() => setOpen(false)}
+                  className="block px-4 py-2.5 rounded-md text-sm font-semibold text-[#0a1628] bg-[#d4a843] text-center"
+                >
+                  Create Account
+                </Link>
+              </>
+            )}
+          </div>
         </div>
       )}
     </header>

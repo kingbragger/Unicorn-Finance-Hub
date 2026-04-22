@@ -10,7 +10,12 @@ import About from "@/pages/about";
 import Services from "@/pages/services";
 import Apply from "@/pages/apply";
 import Contact from "@/pages/contact";
+import Login from "@/pages/login";
+import Signup from "@/pages/signup";
+import ForgotPassword from "@/pages/forgot-password";
+import ResetPassword from "@/pages/reset-password";
 import AdminLogin from "@/pages/admin/login";
+import AdminSetup from "@/pages/admin/setup";
 import AdminDashboard from "@/pages/admin/dashboard";
 import NotFound from "@/pages/not-found";
 
@@ -60,6 +65,21 @@ function Router() {
       </Route>
       <Route path="/contact">
         <PublicLayout><Contact /></PublicLayout>
+      </Route>
+      <Route path="/login">
+        <PublicLayout><Login /></PublicLayout>
+      </Route>
+      <Route path="/signup">
+        <PublicLayout><Signup /></PublicLayout>
+      </Route>
+      <Route path="/forgot-password">
+        <PublicLayout><ForgotPassword /></PublicLayout>
+      </Route>
+      <Route path="/reset-password">
+        <PublicLayout><ResetPassword /></PublicLayout>
+      </Route>
+      <Route path="/admin/setup">
+        <AdminSetup />
       </Route>
       <Route path="/admin/login">
         <AdminLogin />

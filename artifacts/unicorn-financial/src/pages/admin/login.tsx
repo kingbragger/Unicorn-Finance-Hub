@@ -1,7 +1,7 @@
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
-import { useLocation } from "wouter";
+import { useLocation, Link } from "wouter";
 import { Loader2, Shield, AlertCircle, Eye, EyeOff } from "lucide-react";
 import { useState } from "react";
 import { useAdminLogin } from "@workspace/api-client-react";
@@ -9,7 +9,7 @@ import { useAuth } from "@/lib/auth";
 
 const schema = z.object({
   email: z.string().email("Please enter a valid email"),
-  password: z.string().min(6, "Password must be at least 6 characters"),
+  password: z.string().min(1, "Password is required"),
 });
 
 type FormData = z.infer<typeof schema>;
@@ -44,7 +44,7 @@ export default function AdminLogin() {
   };
 
   return (
-    <div className="min-h-screen pt-16 bg-gradient-to-br from-[#0a1628] via-[#0d1f3c] to-[#122952] flex items-center justify-center px-4">
+    <div className="min-h-screen bg-gradient-to-br from-[#0a1628] via-[#0d1f3c] to-[#122952] flex items-center justify-center px-4">
       <div className="w-full max-w-md">
         <div className="text-center mb-8">
           <div className="w-16 h-16 rounded-2xl bg-[#d4a843]/10 border border-[#d4a843]/20 flex items-center justify-center mx-auto mb-4">
@@ -72,7 +72,7 @@ export default function AdminLogin() {
                 type="email"
                 autoComplete="email"
                 className="w-full px-4 py-3 rounded-lg bg-white/10 border border-white/20 text-white placeholder:text-white/40 focus:outline-none focus:ring-2 focus:ring-[#d4a843] focus:border-transparent"
-                placeholder="admin@unicornfinancial.com"
+                placeholder="admin@yourdomain.com"
               />
               {errors.email && <p className="mt-1 text-sm text-red-400">{errors.email.message}</p>}
             </div>
@@ -114,9 +114,12 @@ export default function AdminLogin() {
             </button>
           </form>
 
-          <div className="mt-6 p-3 rounded-lg bg-white/5 border border-white/10">
-            <p className="text-white/50 text-xs text-center">
-              Default credentials: admin@unicornfinancial.com / Admin@123456
+          <div className="mt-6 text-center">
+            <p className="text-white/40 text-xs">
+              First time setup?{" "}
+              <Link href="/admin/setup" className="text-[#d4a843]/70 hover:text-[#d4a843] underline underline-offset-2">
+                Create admin account
+              </Link>
             </p>
           </div>
         </div>
