@@ -22,12 +22,7 @@ export function Navbar() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
           <Link href="/" className="flex items-center gap-2 group">
-            <div className="w-8 h-8 rounded-full bg-gradient-to-br from-[#d4a843] to-[#f0c255] flex items-center justify-center">
-              <span className="text-[#0a1628] font-bold text-sm">U</span>
-            </div>
-            <span className="text-white font-bold text-lg leading-tight">
-              Unicorn <span className="text-[#d4a843]">Financial</span>
-            </span>
+            <img src="/logo.jpg" alt="Unicorn Financial Services" className="h-12 w-auto rounded-md bg-white p-0.5 object-contain" />
           </Link>
 
           <nav className="hidden md:flex items-center gap-1">

@@ -7,13 +7,8 @@ export function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-10">
           <div>
-            <div className="flex items-center gap-2 mb-4">
-              <div className="w-8 h-8 rounded-full bg-gradient-to-br from-[#d4a843] to-[#f0c255] flex items-center justify-center">
-                <span className="text-[#0a1628] font-bold text-sm">U</span>
-              </div>
-              <span className="text-white font-bold text-lg">
-                Unicorn <span className="text-[#d4a843]">Financial</span>
-              </span>
+            <div className="mb-4">
+              <img src="/logo.jpg" alt="Unicorn Financial Services" className="h-16 w-auto rounded-lg bg-white p-1 object-contain" />
             </div>
             <p className="text-sm leading-relaxed mb-4">
               Fast and reliable financial solutions for individuals and businesses. Your trusted partner for personal and business loans.

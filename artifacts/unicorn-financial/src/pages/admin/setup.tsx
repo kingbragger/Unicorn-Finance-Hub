@@ -3,7 +3,7 @@ import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
 import { useLocation } from "wouter";
-import { Eye, EyeOff, Loader2, AlertCircle, Shield, CheckCircle } from "lucide-react";
+import { Eye, EyeOff, Loader2, AlertCircle, CheckCircle } from "lucide-react";
 import { useAuth } from "@/lib/auth";
 
 const schema = z.object({
@@ -82,9 +82,7 @@ export default function AdminSetup() {
     <div className="min-h-screen bg-gradient-to-br from-[#0a1628] via-[#0d1f3c] to-[#122952] flex items-center justify-center px-4">
       <div className="w-full max-w-md">
         <div className="text-center mb-8">
-          <div className="w-16 h-16 rounded-2xl bg-[#d4a843]/10 border border-[#d4a843]/20 flex items-center justify-center mx-auto mb-4">
-            <Shield className="w-8 h-8 text-[#d4a843]" />
-          </div>
+          <img src="/logo.jpg" alt="Unicorn Financial Services" className="h-20 w-auto mx-auto mb-5 rounded-xl bg-white p-1 object-contain" />
           <h1 className="text-3xl font-bold text-white mb-2">Admin Setup</h1>
           <p className="text-white/60 text-sm">Create the administrator account for Unicorn Financial</p>
         </div>

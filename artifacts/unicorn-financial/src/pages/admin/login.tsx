@@ -2,7 +2,7 @@ import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
 import { useLocation, Link } from "wouter";
-import { Loader2, Shield, AlertCircle, Eye, EyeOff } from "lucide-react";
+import { Loader2, AlertCircle, Eye, EyeOff } from "lucide-react";
 import { useState } from "react";
 import { useAdminLogin } from "@workspace/api-client-react";
 import { useAuth } from "@/lib/auth";
@@ -47,9 +47,7 @@ export default function AdminLogin() {
     <div className="min-h-screen bg-gradient-to-br from-[#0a1628] via-[#0d1f3c] to-[#122952] flex items-center justify-center px-4">
       <div className="w-full max-w-md">
         <div className="text-center mb-8">
-          <div className="w-16 h-16 rounded-2xl bg-[#d4a843]/10 border border-[#d4a843]/20 flex items-center justify-center mx-auto mb-4">
-            <Shield className="w-8 h-8 text-[#d4a843]" />
-          </div>
+          <img src="/logo.jpg" alt="Unicorn Financial Services" className="h-20 w-auto mx-auto mb-5 rounded-xl bg-white p-1 object-contain" />
           <h1 className="text-3xl font-bold text-white mb-2">Admin Portal</h1>
           <p className="text-white/60 text-sm">Restricted access. Authorized personnel only.</p>
         </div>
