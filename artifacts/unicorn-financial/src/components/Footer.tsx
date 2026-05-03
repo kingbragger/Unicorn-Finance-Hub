@@ -1,34 +1,27 @@
 import { Link } from "wouter";
-import { Phone, Mail, MapPin, Facebook, Twitter, Linkedin, Instagram } from "lucide-react";
+import { MessageCircle, Mail, Clock } from "lucide-react";
 
 export function Footer() {
   return (
     <footer className="bg-[#060e1c] border-t border-white/10 text-white/70">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-10">
-          <div>
-            <div className="mb-4">
-              <img src="/logo.jpg" alt="Unicorn Financial Services" className="h-16 w-auto rounded-lg bg-white p-1 object-contain" />
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
+
+          {/* Brand */}
+          <div className="lg:col-span-1">
+            <div className="mb-5">
+              <img src="/logo.jpg" alt="Unicorn Financial Services" className="h-20 w-auto rounded-xl bg-white p-1.5 object-contain" />
             </div>
-            <p className="text-sm leading-relaxed mb-4">
-              Fast and reliable financial solutions for individuals and businesses. Your trusted partner for personal and business loans.
+            <p className="text-sm leading-relaxed mb-3">
+              Start Small. Growing With You.
             </p>
-            <div className="flex gap-3">
-              {[Facebook, Twitter, Linkedin, Instagram].map((Icon, i) => (
-                <a
-                  key={i}
-                  href="#"
-                  className="w-8 h-8 rounded-full bg-white/5 hover:bg-[#d4a843]/20 hover:text-[#d4a843] flex items-center justify-center transition-colors"
-                >
-                  <Icon className="w-4 h-4" />
-                </a>
-              ))}
-            </div>
+            <p className="text-xs text-white/40">NCR Registration Number: Pending</p>
           </div>
 
+          {/* Quick Links */}
           <div>
             <h4 className="text-white font-semibold mb-4">Quick Links</h4>
-            <ul className="space-y-2 text-sm">
+            <ul className="space-y-2.5 text-sm">
               {[
                 { href: "/", label: "Home" },
                 { href: "/about", label: "About Us" },
@@ -45,45 +38,66 @@ export function Footer() {
             </ul>
           </div>
 
+          {/* Legal */}
           <div>
-            <h4 className="text-white font-semibold mb-4">Services</h4>
-            <ul className="space-y-2 text-sm">
-              {["Personal Loans", "Business Loans", "Credit Assistance", "Debt Consolidation", "Emergency Loans"].map((s) => (
-                <li key={s}>
-                  <Link href="/services" className="hover:text-[#d4a843] transition-colors">
-                    {s}
-                  </Link>
+            <h4 className="text-white font-semibold mb-4">Legal</h4>
+            <ul className="space-y-2.5 text-sm">
+              {[
+                { label: "Privacy Policy" },
+                { label: "Terms of Service" },
+                { label: "POPIA" },
+                { label: "Complaints Procedure" },
+              ].map((item) => (
+                <li key={item.label}>
+                  <a href="#" className="hover:text-[#d4a843] transition-colors">{item.label}</a>
                 </li>
               ))}
             </ul>
           </div>
 
+          {/* Contact */}
           <div>
-            <h4 className="text-white font-semibold mb-4">Contact Us</h4>
-            <ul className="space-y-3 text-sm">
-              <li className="flex items-start gap-2.5">
-                <Phone className="w-4 h-4 mt-0.5 text-[#d4a843] shrink-0" />
-                <span>+27 (0) 11 000 1234</span>
+            <h4 className="text-white font-semibold mb-4">Contact</h4>
+            <ul className="space-y-4 text-sm">
+              <li className="flex items-start gap-3">
+                <MessageCircle className="w-4 h-4 mt-0.5 text-[#d4a843] shrink-0" />
+                <div>
+                  <div className="text-white/50 text-xs mb-0.5">WhatsApp</div>
+                  <span className="text-white/50 italic">Coming soon</span>
+                </div>
               </li>
-              <li className="flex items-start gap-2.5">
+              <li className="flex items-start gap-3">
                 <Mail className="w-4 h-4 mt-0.5 text-[#d4a843] shrink-0" />
-                <span>info@unicornfinancial.com</span>
+                <div>
+                  <div className="text-white/50 text-xs mb-0.5">Email</div>
+                  <span className="text-white/50 italic">Coming soon</span>
+                </div>
               </li>
-              <li className="flex items-start gap-2.5">
-                <MapPin className="w-4 h-4 mt-0.5 text-[#d4a843] shrink-0" />
-                <span>123 Finance Street, Sandton, Johannesburg, 2196</span>
+              <li className="flex items-start gap-3">
+                <Clock className="w-4 h-4 mt-0.5 text-[#d4a843] shrink-0" />
+                <div>
+                  <div className="text-white/50 text-xs mb-0.5">Operating hours</div>
+                  <span className="text-white/50 italic">Coming soon</span>
+                </div>
               </li>
             </ul>
           </div>
         </div>
 
-        <div className="border-t border-white/10 pt-6 flex flex-col sm:flex-row justify-between items-center gap-3 text-sm">
-          <p>© {new Date().getFullYear()} Unicorn Financial Services. All rights reserved.</p>
-          <div className="flex gap-4">
-            <a href="#" className="hover:text-[#d4a843] transition-colors">Privacy Policy</a>
-            <a href="#" className="hover:text-[#d4a843] transition-colors">Terms of Service</a>
-            <a href="#" className="hover:text-[#d4a843] transition-colors">POPIA</a>
+        {/* Compliance notices */}
+        <div className="border-t border-white/10 pt-8 mb-6">
+          <div className="bg-white/3 rounded-2xl p-6 space-y-3 text-xs text-white/40 leading-relaxed">
+            <p className="font-semibold text-white/60 text-sm mb-2">Privacy Policy</p>
+            <p>Your information is handled with care. We collect your information to process your application, verify your details, and meet legal requirements. We may share information with credit bureaus and payment processors. We do not sell your personal data.</p>
+
+            <p className="font-semibold text-white/60 text-sm mt-4 mb-2">Complaints Procedure</p>
+            <p>Not happy? Let us fix it. Step 1: Contact us directly. We aim to respond within 5 to 10 working days. Step 2: If unresolved, you may escalate to the National Credit Regulator or the National Consumer Tribunal.</p>
           </div>
+        </div>
+
+        <div className="flex flex-col sm:flex-row justify-between items-center gap-3 text-xs text-white/40">
+          <p>© {new Date().getFullYear()} Unicorn Financial Services. All rights reserved.</p>
+          <p>NCR Registration Number: Pending | POPIA Compliant</p>
         </div>
       </div>
     </footer>

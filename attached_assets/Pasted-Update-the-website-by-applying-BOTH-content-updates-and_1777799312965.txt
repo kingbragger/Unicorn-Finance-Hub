@@ -1,0 +1,259 @@
+Update the website by applying BOTH content updates and UI improvements.
+
+STRICT RULES:
+
+Do NOT rebuild the project
+Do NOT change backend logic, routing, database, or functionality
+Do NOT regenerate full pages
+Only update content and improve UI styling/layout
+Keep all existing components and structure intact
+
+CRITICAL:
+
+Do NOT use dash symbols anywhere across the website
+Remove any wording that says “NCR Registered”
+Keep only: “NCR Registration Number: Pending” in the footer
+Keep all legal and compliance sections visible
+Maintain a clean, human, and friendly tone
+✍️ APPLY CONTENT (EXACTLY AS PROVIDED)
+HOME PAGE
+Hero Section
+
+Headline:
+A little help can go a long way.
+
+Subtext:
+Access funds from R500 to R2000 simply, clearly, and on your terms.
+
+Buttons:
+Apply
+How it works
+
+Positioning Section
+
+Not just for getting by, but for getting ahead.
+
+Access to small amounts of money can unlock real opportunities:
+Getting to a job interview
+Buying materials to start something small
+Covering costs that move you forward
+
+Notice
+
+We’re currently preparing for launch. Applications will open soon.
+
+Why choose us
+
+Simple application
+Clear repayment upfront
+No hidden costs
+Built for short term needs
+Designed with real people in mind
+
+ABOUT US
+
+We started Unicorn Financial Services with a simple belief:
+access to money should open doors, not create more pressure.
+
+For many people, small amounts of money can make a big difference.
+Not just to get through the day, but to take a step forward.
+
+That could mean:
+Attending an interview
+Buying stock to sell
+Starting something small
+
+We’re here to support that journey responsibly, simply, and with respect.
+
+HOW IT WORKS
+
+No complicated process. Just clear steps.
+
+Apply online
+Upload your details
+We assess affordability
+Get a response
+
+If approved, funds are paid directly to you.
+
+ACCESS DETAILS
+
+Access: R500 to R2000
+Repayment period: 7 days to 3 months
+
+One agreed repayment plan
+Full repayment amount shown before acceptance
+
+WHO IT’S FOR
+
+Our service is designed for people who need short term financial support, including:
+
+Salaried individuals
+Self employed individuals
+Side hustlers and small scale starters
+SASSA beneficiaries
+
+If you have a source of income, we assess what’s affordable for you.
+
+RESPONSIBLE APPROACH
+
+We don’t believe in putting people under pressure.
+
+Before anything is approved, we:
+Check affordability
+Review your information
+Ensure repayment is manageable
+
+If it doesn’t make sense, we won’t offer it.
+
+CONTACT
+
+WhatsApp: ______
+Email: ______
+Operating hours: ______
+
+PRIVACY POLICY
+
+Your information is handled with care.
+
+We collect your information to:
+Process your application
+Verify your details
+Meet legal requirements
+
+We may share information with:
+Credit bureaus
+Payment processors
+
+We do not sell your personal data.
+
+COMPLAINTS PROCEDURE
+
+Not happy? Let’s fix it.
+
+Step 1: Contact us directly
+We aim to respond within 5 to 10 working days
+
+Step 2: If unresolved
+You may escalate to:
+The National Credit Regulator
+National Consumer Tribunal
+
+FOOTER
+
+Unicorn Financial Services
+NCR Registration Number: Pending
+
+PRICING SECTION
+
+Pricing (Simple and Clear)
+
+We keep pricing straightforward with no surprises.
+
+When you apply, you will always see your full repayment before you accept.
+
+Interest: 1% per month
+Once off fee: R150
+Monthly fee: R69 including VAT
+
+Example
+
+Access R1000 over 3 months
+
+Interest: R30
+Monthly fees: R207
+Once off fee: R150
+
+Total repayment: R1387
+Monthly instalment: R462.33
+
+You will always see your exact amount before confirming.
+
+LOAN LOGIC (DO NOT CHANGE SYSTEM STRUCTURE)
+
+Loan range: R500 to R2000
+Terms: 1 month, 2 months, 3 months
+
+Interest = Loan Amount × 1% × Months
+Service fee = R69 × Months
+Initiation fee = R150
+
+Total = Loan + Interest + Service Fees + Initiation Fee
+Monthly = Total ÷ Months
+
+Round to 2 decimals
+
+COMPLIANCE
+
+Ensure system displays before confirmation:
+
+Loan amount
+Interest
+Service fees
+Initiation fee
+Total repayment
+Monthly instalment
+Loan term
+
+User must accept before continuing
+
+🎨 APPLY UI IMPROVEMENTS (LIKE PROVIDED DESIGN STYLE)
+
+Improve ONLY styling and layout to match a modern fintech marketing look.
+
+DESIGN STYLE:
+Dark navy theme
+Green and gold accents
+Soft gradients
+Clean spacing
+Rounded sections
+HOMEPAGE LAYOUT:
+HERO
+Bold headline
+Subtext
+Apply + How it works buttons
+Add human lifestyle image
+Gradient overlay
+VALUE SECTION
+
+Create 3 visual cards:
+
+Getting to a job interview
+Starting something small
+Taking the next step
+
+Include icons and clean layout
+
+GUIDANCE SECTION
+
+Add:
+
+Know your full repayment
+Only borrow what you can afford
+Understand terms clearly
+
+FEATURES SECTION
+
+Simple
+Clear
+Designed for you
+
+Include:
+R500 to R2000
+Short term support
+Clear repayment
+
+FINAL CTA
+
+Start Small. Growing With You.
+
+We believe progress does not have to start big.
+
+Button: Apply Now
+
+✅ FINAL RESULT
+Modern fintech look
+Human and relatable
+Clean and professional
+No structural changes
+Fully functional

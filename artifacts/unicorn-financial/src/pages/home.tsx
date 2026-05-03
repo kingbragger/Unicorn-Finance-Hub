@@ -1,40 +1,51 @@
 import { Link } from "wouter";
-import { ArrowRight, Shield, Clock, Award, ChevronRight, CheckCircle } from "lucide-react";
+import { ArrowRight, CheckCircle, Briefcase, Sprout, TrendingUp, BookOpen, ShieldCheck, Eye, Users, Clock } from "lucide-react";
 import { useUserAuth } from "@/lib/auth";
 
-const services = [
+const valueCards = [
   {
-    icon: "💼",
-    title: "Personal Loans",
-    desc: "Flexible personal loans tailored to your needs, with competitive rates and fast approval.",
-    amount: "Up to R500,000",
+    icon: Briefcase,
+    title: "Getting to a job interview",
+    desc: "Transport, clothing, or anything you need to show up ready.",
   },
   {
-    icon: "🏢",
-    title: "Business Loans",
-    desc: "Fuel your business growth with our business financing solutions for SMEs and corporates.",
-    amount: "Up to R5,000,000",
+    icon: Sprout,
+    title: "Starting something small",
+    desc: "Buy stock, cover setup costs, or take that first step forward.",
   },
   {
-    icon: "📊",
-    title: "Credit Assistance",
-    desc: "Expert credit counseling and assistance to help you manage debt and improve your financial health.",
-    amount: "Tailored solutions",
+    icon: TrendingUp,
+    title: "Taking the next step",
+    desc: "Small moves add up. We help you make them happen.",
   },
 ];
 
-const highlights = [
-  { icon: Clock, title: "Fast Approval", desc: "Get a decision within 24 hours. We respect your time and urgency." },
-  { icon: Shield, title: "Secure & Trusted", desc: "Fully regulated and compliant. Your data and finances are always protected." },
-  { icon: Award, title: "Competitive Rates", desc: "Transparent interest rates tailored to your financial profile and needs." },
+const guidanceTips = [
+  { icon: Eye, text: "Know your full repayment before you accept" },
+  { icon: BookOpen, text: "Only borrow what you can afford to repay" },
+  { icon: ShieldCheck, text: "Understand your terms clearly upfront" },
 ];
 
-const benefits = [
-  "No hidden fees — full transparency on all costs",
-  "NCR registered and POPIA compliant",
-  "Dedicated advisor assigned to your application",
-  "Flexible repayment terms to suit your situation",
-  "Secure online application — takes under 10 minutes",
+const whyUs = [
+  "Simple application",
+  "Clear repayment upfront",
+  "No hidden costs",
+  "Built for short term needs",
+  "Designed with real people in mind",
+];
+
+const whoFor = [
+  "Salaried individuals",
+  "Self employed individuals",
+  "Side hustlers and small scale starters",
+  "SASSA beneficiaries",
+];
+
+const howItWorks = [
+  { step: "01", title: "Apply online", desc: "Complete a simple online application in minutes." },
+  { step: "02", title: "Upload your details", desc: "Share the information we need to assess your application." },
+  { step: "03", title: "We assess affordability", desc: "We review what is manageable for you before any offer is made." },
+  { step: "04", title: "Get a response", desc: "If approved, funds are paid directly to you." },
 ];
 
 export default function Home() {
@@ -42,64 +53,63 @@ export default function Home() {
 
   return (
     <div className="min-h-screen">
+
       {/* Hero */}
       <section className="relative min-h-screen bg-gradient-to-br from-[#0a1628] via-[#0d1f3c] to-[#122952] flex items-center overflow-hidden">
         <div className="absolute inset-0">
-          <div className="absolute top-1/4 right-1/4 w-96 h-96 bg-[#d4a843]/5 rounded-full blur-3xl" />
-          <div className="absolute bottom-1/4 left-1/3 w-64 h-64 bg-blue-500/5 rounded-full blur-3xl" />
+          <div className="absolute top-1/4 right-1/4 w-96 h-96 bg-[#d4a843]/6 rounded-full blur-3xl" />
+          <div className="absolute bottom-1/4 left-1/3 w-72 h-72 bg-[#2a7a3a]/8 rounded-full blur-3xl" />
           <div className="absolute inset-0 opacity-10" style={{ backgroundImage: "radial-gradient(circle at 1px 1px, rgba(255,255,255,0.05) 1px, transparent 0)", backgroundSize: "40px 40px" }} />
         </div>
 
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-24 pb-32">
-          <div className="max-w-3xl">
-            <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-[#d4a843]/10 border border-[#d4a843]/20 text-[#d4a843] text-sm font-medium mb-6">
-              <Shield className="w-3.5 h-3.5" />
-              NCR Registered Financial Partner
-            </div>
-
+        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 pb-40">
+          <div className="max-w-2xl">
             {isUserAuthenticated && (
-              <p className="text-[#d4a843] font-semibold mb-2">Welcome back, {user?.name}.</p>
+              <p className="text-[#d4a843] font-semibold mb-3 text-sm">Welcome back, {user?.name}.</p>
             )}
 
             <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold text-white mb-6 leading-tight">
-              Fast & Reliable
+              A little help can
               <span className="block text-transparent bg-clip-text bg-gradient-to-r from-[#d4a843] to-[#f0c255]">
-                Financial Solutions
+                go a long way.
               </span>
             </h1>
 
-            <p className="text-xl text-white/70 mb-8 leading-relaxed max-w-xl">
-              Whether you need a personal loan, business financing, or credit assistance, we deliver fast approvals and transparent terms — because your financial goals matter.
+            <p className="text-xl text-white/70 mb-4 leading-relaxed">
+              Access funds from R500 to R2000 simply, clearly, and on your terms.
             </p>
+
+            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#2a7a3a]/20 border border-[#2a7a3a]/40 text-[#5cb870] text-sm font-medium mb-10">
+              <Clock className="w-3.5 h-3.5" />
+              We are currently preparing for launch. Applications will open soon.
+            </div>
 
             <div className="flex flex-wrap gap-4">
               <Link
                 href="/apply"
-                className="group flex items-center gap-2 px-8 py-4 bg-gradient-to-r from-[#d4a843] to-[#f0c255] text-[#0a1628] font-bold rounded-lg hover:shadow-lg hover:shadow-[#d4a843]/20 transition-all"
+                className="group flex items-center gap-2 px-8 py-4 bg-gradient-to-r from-[#d4a843] to-[#f0c255] text-[#0a1628] font-bold rounded-xl hover:shadow-lg hover:shadow-[#d4a843]/20 transition-all"
               >
-                Apply Now
+                Apply
                 <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
               </Link>
               <Link
-                href="/services"
-                className="flex items-center gap-2 px-8 py-4 border border-white/20 text-white rounded-lg hover:bg-white/5 hover:border-white/40 transition-all"
+                href="#how-it-works"
+                className="flex items-center gap-2 px-8 py-4 border border-white/25 text-white rounded-xl hover:bg-white/8 hover:border-white/40 transition-all"
               >
-                View Services
-                <ChevronRight className="w-5 h-5" />
+                How it works
               </Link>
             </div>
           </div>
         </div>
 
-        {/* Key commitments bar */}
         <div className="absolute bottom-0 left-0 right-0 bg-white/5 border-t border-white/10 backdrop-blur-sm">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5">
             <div className="grid grid-cols-2 lg:grid-cols-4 gap-6">
               {[
-                { value: "24hrs", label: "Decision Time" },
+                { value: "R500", label: "Minimum Access" },
+                { value: "R2000", label: "Maximum Access" },
                 { value: "100%", label: "Transparent Fees" },
                 { value: "Secure", label: "Encrypted Applications" },
-                { value: "NCR", label: "Registered & Compliant" },
               ].map((item) => (
                 <div key={item.label} className="text-center">
                   <div className="text-2xl font-bold text-[#d4a843]">{item.value}</div>
@@ -111,114 +121,224 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Why Choose Us */}
-      <section className="py-20 bg-white">
+      {/* Value Section */}
+      <section className="py-24 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-12">
-            <h2 className="text-4xl font-bold text-[#0a1628] mb-4">Why Choose Unicorn Financial?</h2>
-            <p className="text-[#0a1628]/60 max-w-xl mx-auto">We combine expertise, speed, and transparency to deliver financial solutions that work for you.</p>
+          <div className="text-center mb-4">
+            <p className="text-[#2a7a3a] font-semibold text-sm uppercase tracking-wider mb-3">What it can unlock</p>
+            <h2 className="text-4xl font-bold text-[#0a1628] mb-4">Not just for getting by, but for getting ahead.</h2>
+            <p className="text-[#0a1628]/60 max-w-xl mx-auto leading-relaxed">Access to small amounts of money can unlock real opportunities.</p>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {highlights.map((item) => (
-              <div key={item.title} className="text-center p-8 rounded-2xl border border-[#0a1628]/8 hover:shadow-xl hover:border-[#d4a843]/20 transition-all group">
-                <div className="w-14 h-14 rounded-full bg-[#0a1628]/5 group-hover:bg-[#d4a843]/10 flex items-center justify-center mx-auto mb-5 transition-colors">
-                  <item.icon className="w-7 h-7 text-[#0a1628] group-hover:text-[#d4a843] transition-colors" />
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-14">
+            {valueCards.map((card) => (
+              <div key={card.title} className="group p-8 rounded-2xl border border-[#0a1628]/8 hover:border-[#d4a843]/30 hover:shadow-xl transition-all bg-white">
+                <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-[#0a1628] to-[#122952] flex items-center justify-center mb-6 group-hover:from-[#d4a843] group-hover:to-[#f0c255] transition-all">
+                  <card.icon className="w-7 h-7 text-[#d4a843] group-hover:text-[#0a1628] transition-colors" />
                 </div>
-                <h3 className="text-xl font-bold text-[#0a1628] mb-2">{item.title}</h3>
-                <p className="text-[#0a1628]/60 text-sm leading-relaxed">{item.desc}</p>
+                <h3 className="text-xl font-bold text-[#0a1628] mb-3">{card.title}</h3>
+                <p className="text-[#0a1628]/60 leading-relaxed text-sm">{card.desc}</p>
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      {/* Services Preview */}
-      <section className="py-20 bg-[#f8f9fc]">
+      {/* How It Works */}
+      <section id="how-it-works" className="py-24 bg-[#f8f9fc]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-12">
-            <h2 className="text-4xl font-bold text-[#0a1628] mb-4">Our Financial Services</h2>
-            <p className="text-[#0a1628]/60 max-w-xl mx-auto">Comprehensive financial solutions designed to meet your personal and business needs.</p>
+          <div className="text-center mb-14">
+            <p className="text-[#2a7a3a] font-semibold text-sm uppercase tracking-wider mb-3">The process</p>
+            <h2 className="text-4xl font-bold text-[#0a1628] mb-4">No complicated process. Just clear steps.</h2>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
-            {services.map((svc) => (
-              <div key={svc.title} className="bg-white rounded-2xl p-8 border border-[#0a1628]/8 hover:shadow-xl hover:border-[#d4a843]/30 transition-all group">
-                <div className="text-4xl mb-4">{svc.icon}</div>
-                <h3 className="text-xl font-bold text-[#0a1628] mb-2">{svc.title}</h3>
-                <p className="text-[#0a1628]/60 text-sm leading-relaxed mb-4">{svc.desc}</p>
-                <div className="text-[#d4a843] font-semibold text-sm mb-5">{svc.amount}</div>
-                <Link
-                  href="/apply"
-                  className="block text-center px-6 py-2.5 bg-[#0a1628] text-white rounded-lg text-sm font-medium hover:bg-[#122952] transition-colors"
-                >
-                  Apply Now
-                </Link>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            {howItWorks.map((step) => (
+              <div key={step.step} className="bg-white rounded-2xl p-8 border border-[#0a1628]/8 hover:shadow-lg transition-all relative">
+                <div className="text-5xl font-black text-[#0a1628]/6 absolute top-6 right-6">{step.step}</div>
+                <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#d4a843] to-[#f0c255] flex items-center justify-center mb-5">
+                  <span className="text-[#0a1628] font-bold text-sm">{step.step}</span>
+                </div>
+                <h3 className="text-lg font-bold text-[#0a1628] mb-2">{step.title}</h3>
+                <p className="text-[#0a1628]/60 text-sm leading-relaxed">{step.desc}</p>
               </div>
             ))}
           </div>
-          <div className="text-center">
-            <Link href="/services" className="inline-flex items-center gap-2 text-[#d4a843] font-semibold hover:gap-3 transition-all">
-              View All Services <ArrowRight className="w-4 h-4" />
-            </Link>
-          </div>
+          <p className="text-center text-[#0a1628]/60 mt-8 text-sm">If approved, funds are paid directly to you.</p>
         </div>
       </section>
 
-      {/* Benefits */}
-      <section className="py-20 bg-white">
+      {/* Access Details + Who It's For */}
+      <section className="py-24 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
+
+            <div className="bg-gradient-to-br from-[#0a1628] to-[#122952] rounded-3xl p-10 text-white">
+              <p className="text-[#d4a843] font-semibold text-sm uppercase tracking-wider mb-3">Access details</p>
+              <h3 className="text-3xl font-bold mb-8">Simple and clear terms.</h3>
+              <div className="space-y-5">
+                <div className="flex justify-between items-center border-b border-white/10 pb-4">
+                  <span className="text-white/70">Loan range</span>
+                  <span className="font-bold text-[#d4a843]">R500 to R2000</span>
+                </div>
+                <div className="flex justify-between items-center border-b border-white/10 pb-4">
+                  <span className="text-white/70">Repayment period</span>
+                  <span className="font-bold">7 days to 3 months</span>
+                </div>
+                <div className="flex justify-between items-center border-b border-white/10 pb-4">
+                  <span className="text-white/70">Repayment plan</span>
+                  <span className="font-bold">One agreed plan</span>
+                </div>
+                <div className="flex justify-between items-center">
+                  <span className="text-white/70">Full amount shown</span>
+                  <span className="font-bold text-[#5cb870]">Before you accept</span>
+                </div>
+              </div>
+            </div>
+
             <div>
-              <h2 className="text-4xl font-bold text-[#0a1628] mb-4">Our Commitment to You</h2>
-              <p className="text-[#0a1628]/60 mb-8 leading-relaxed">
-                At Unicorn Financial, every client receives professional, ethical service with full transparency. Here's what you can expect when you work with us:
-              </p>
+              <p className="text-[#2a7a3a] font-semibold text-sm uppercase tracking-wider mb-3">Who it is for</p>
+              <h3 className="text-3xl font-bold text-[#0a1628] mb-4">Designed for real people.</h3>
+              <p className="text-[#0a1628]/60 leading-relaxed mb-8">Our service is designed for people who need short term financial support. If you have a source of income, we assess what is affordable for you.</p>
+              <div className="grid grid-cols-1 gap-3 mb-8">
+                {whoFor.map((item) => (
+                  <div key={item} className="flex items-center gap-3 p-4 rounded-xl bg-[#f8f9fc] border border-[#0a1628]/8">
+                    <CheckCircle className="w-5 h-5 text-[#2a7a3a] shrink-0" />
+                    <span className="text-[#0a1628] font-medium text-sm">{item}</span>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Why Choose Us */}
+      <section className="py-24 bg-[#f8f9fc]">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            <div>
+              <p className="text-[#2a7a3a] font-semibold text-sm uppercase tracking-wider mb-3">Why choose us</p>
+              <h2 className="text-4xl font-bold text-[#0a1628] mb-6">Built around you.</h2>
+              <p className="text-[#0a1628]/60 leading-relaxed mb-8">We built this service with real people in mind. No jargon, no pressure, no surprises.</p>
               <ul className="space-y-4">
-                {benefits.map((benefit) => (
-                  <li key={benefit} className="flex items-start gap-3">
-                    <CheckCircle className="w-5 h-5 text-[#d4a843] shrink-0 mt-0.5" />
-                    <span className="text-[#0a1628]/80 text-sm">{benefit}</span>
+                {whyUs.map((item) => (
+                  <li key={item} className="flex items-center gap-3">
+                    <div className="w-6 h-6 rounded-full bg-[#2a7a3a]/10 flex items-center justify-center shrink-0">
+                      <CheckCircle className="w-4 h-4 text-[#2a7a3a]" />
+                    </div>
+                    <span className="text-[#0a1628]/80">{item}</span>
                   </li>
                 ))}
               </ul>
             </div>
-            <div className="bg-gradient-to-br from-[#0a1628] to-[#122952] rounded-2xl p-10 text-white">
-              <h3 className="text-2xl font-bold mb-4">Ready to Get Started?</h3>
-              <p className="text-white/70 mb-6 leading-relaxed">
-                Complete your application online in minutes. Our team reviews every application personally and will contact you with a decision.
-              </p>
-              <Link
-                href={isUserAuthenticated ? "/apply" : "/signup"}
-                className="inline-flex items-center gap-2 px-6 py-3.5 bg-gradient-to-r from-[#d4a843] to-[#f0c255] text-[#0a1628] font-bold rounded-lg hover:shadow-lg transition-all"
-              >
-                {isUserAuthenticated ? "Apply Now" : "Create Account & Apply"}
-                <ArrowRight className="w-5 h-5" />
-              </Link>
+
+            <div className="space-y-4">
+              <p className="text-[#d4a843] font-semibold text-sm uppercase tracking-wider mb-5">Borrow wisely</p>
+              {guidanceTips.map((tip) => (
+                <div key={tip.text} className="flex items-center gap-4 p-5 bg-white rounded-2xl border border-[#0a1628]/8 shadow-sm">
+                  <div className="w-10 h-10 rounded-xl bg-[#d4a843]/10 flex items-center justify-center shrink-0">
+                    <tip.icon className="w-5 h-5 text-[#d4a843]" />
+                  </div>
+                  <span className="text-[#0a1628] font-medium">{tip.text}</span>
+                </div>
+              ))}
             </div>
           </div>
         </div>
       </section>
 
-      {/* CTA */}
-      <section className="py-20 bg-gradient-to-r from-[#0a1628] to-[#122952]">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-4xl font-bold text-white mb-4">Apply Online Today</h2>
-          <p className="text-white/70 mb-8 max-w-xl mx-auto">Complete your application in minutes. Get a decision within 24 hours. No hidden fees, no surprises.</p>
-          <div className="flex flex-wrap gap-4 justify-center">
-            <Link
-              href="/apply"
-              className="px-8 py-4 bg-gradient-to-r from-[#d4a843] to-[#f0c255] text-[#0a1628] font-bold rounded-lg hover:shadow-lg transition-all"
-            >
-              Start Your Application
-            </Link>
-            <Link
-              href="/contact"
-              className="px-8 py-4 border border-white/20 text-white rounded-lg hover:bg-white/5 transition-all"
-            >
-              Talk to an Advisor
-            </Link>
+      {/* Pricing */}
+      <section className="py-24 bg-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-14">
+            <p className="text-[#2a7a3a] font-semibold text-sm uppercase tracking-wider mb-3">Pricing</p>
+            <h2 className="text-4xl font-bold text-[#0a1628] mb-4">Simple and clear.</h2>
+            <p className="text-[#0a1628]/60 max-w-xl mx-auto leading-relaxed">We keep pricing straightforward with no surprises. When you apply, you will always see your full repayment before you accept.</p>
+          </div>
+
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-start">
+            <div className="space-y-4">
+              {[
+                { label: "Interest rate", value: "1% per month" },
+                { label: "Once off initiation fee", value: "R150" },
+                { label: "Monthly service fee", value: "R69 including VAT" },
+              ].map((row) => (
+                <div key={row.label} className="flex justify-between items-center p-5 rounded-2xl bg-[#f8f9fc] border border-[#0a1628]/8">
+                  <span className="text-[#0a1628]/70 font-medium">{row.label}</span>
+                  <span className="text-[#0a1628] font-bold text-lg">{row.value}</span>
+                </div>
+              ))}
+            </div>
+
+            <div className="bg-gradient-to-br from-[#0a1628] to-[#122952] rounded-3xl p-8 text-white">
+              <p className="text-[#d4a843] font-semibold text-sm uppercase tracking-wider mb-2">Example</p>
+              <h3 className="text-2xl font-bold mb-6">R1000 over 3 months</h3>
+              <div className="space-y-3 mb-6">
+                {[
+                  { label: "Interest", value: "R30" },
+                  { label: "Monthly fees", value: "R207" },
+                  { label: "Once off fee", value: "R150" },
+                ].map((row) => (
+                  <div key={row.label} className="flex justify-between text-sm border-b border-white/10 pb-3">
+                    <span className="text-white/70">{row.label}</span>
+                    <span className="font-semibold">{row.value}</span>
+                  </div>
+                ))}
+                <div className="flex justify-between pt-2">
+                  <span className="text-white/70 font-medium">Total repayment</span>
+                  <span className="font-black text-[#d4a843] text-xl">R1387</span>
+                </div>
+                <div className="flex justify-between">
+                  <span className="text-white/70 font-medium">Monthly instalment</span>
+                  <span className="font-bold text-lg">R462.33</span>
+                </div>
+              </div>
+              <p className="text-white/50 text-xs">You will always see your exact amount before confirming.</p>
+            </div>
           </div>
         </div>
       </section>
+
+      {/* Responsible Approach */}
+      <section className="py-24 bg-[#f8f9fc]">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="max-w-3xl mx-auto text-center">
+            <p className="text-[#2a7a3a] font-semibold text-sm uppercase tracking-wider mb-3">Responsible lending</p>
+            <h2 className="text-4xl font-bold text-[#0a1628] mb-4">We do not believe in putting people under pressure.</h2>
+            <p className="text-[#0a1628]/60 leading-relaxed mb-10">Before anything is approved, we check affordability, review your information, and ensure repayment is manageable. If it does not make sense, we will not offer it.</p>
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 text-left">
+              {[
+                { icon: ShieldCheck, title: "Check affordability", desc: "We only offer what you can realistically repay." },
+                { icon: Eye, title: "Review your information", desc: "Every application is assessed with care." },
+                { icon: Users, title: "Ensure manageability", desc: "Repayment must work for your situation." },
+              ].map((item) => (
+                <div key={item.title} className="bg-white rounded-2xl p-6 border border-[#0a1628]/8">
+                  <item.icon className="w-6 h-6 text-[#2a7a3a] mb-3" />
+                  <h4 className="font-bold text-[#0a1628] mb-2">{item.title}</h4>
+                  <p className="text-[#0a1628]/60 text-sm leading-relaxed">{item.desc}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Final CTA */}
+      <section className="py-24 bg-gradient-to-br from-[#0a1628] via-[#0d1f3c] to-[#122952]">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+          <h2 className="text-5xl font-bold text-white mb-4">Start Small.</h2>
+          <p className="text-3xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-[#d4a843] to-[#f0c255] mb-6">Growing With You.</p>
+          <p className="text-white/70 mb-10 max-w-lg mx-auto leading-relaxed">We believe progress does not have to start big.</p>
+          <Link
+            href={isUserAuthenticated ? "/apply" : "/signup"}
+            className="inline-flex items-center gap-2 px-10 py-5 bg-gradient-to-r from-[#d4a843] to-[#f0c255] text-[#0a1628] font-bold rounded-xl hover:shadow-lg hover:shadow-[#d4a843]/20 transition-all text-lg"
+          >
+            Apply Now
+            <ArrowRight className="w-5 h-5" />
+          </Link>
+        </div>
+      </section>
+
     </div>
   );
 }

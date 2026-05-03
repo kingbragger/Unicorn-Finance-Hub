@@ -1,63 +1,68 @@
 import { Link } from "wouter";
-import { Shield, Target, Eye, CheckCircle, Award, Users, Clock, TrendingUp } from "lucide-react";
+import { Target, Eye, CheckCircle, ShieldCheck, Heart, Users } from "lucide-react";
 
 const whyUs = [
-  { icon: Clock, title: "Fast Processing", desc: "24-hour approval decisions so you never wait long for the funds you need." },
-  { icon: Shield, title: "Fully Regulated", desc: "Registered with the National Credit Regulator (NCR) and fully compliant with the NCA." },
-  { icon: Award, title: "Expert Team", desc: "Over 50 dedicated financial professionals with decades of combined experience." },
-  { icon: TrendingUp, title: "Competitive Rates", desc: "We offer some of the most competitive interest rates in the South African market." },
+  { icon: Target, title: "Simple process", desc: "No complicated forms or lengthy procedures. We keep it clear and straightforward." },
+  { icon: ShieldCheck, title: "Responsible lending", desc: "We only offer what makes sense for your situation. If it does not work for you, we will not offer it." },
+  { icon: Heart, title: "Designed for real people", desc: "Built with everyday people in mind, not just those with perfect financial histories." },
+  { icon: Eye, title: "Full transparency", desc: "You see every cost before you accept. No hidden fees, no surprises after the fact." },
 ];
 
 export default function About() {
   return (
     <div className="min-h-screen pt-16">
       {/* Hero */}
-      <section className="bg-gradient-to-br from-[#0a1628] via-[#0d1f3c] to-[#122952] py-20">
+      <section className="bg-gradient-to-br from-[#0a1628] via-[#0d1f3c] to-[#122952] py-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h1 className="text-5xl font-bold text-white mb-4">About Unicorn Financial Services</h1>
-          <p className="text-white/70 text-xl max-w-2xl mx-auto">
-            A trusted financial partner helping individuals and businesses achieve their goals since 2010.
+          <p className="text-[#d4a843] font-semibold text-sm uppercase tracking-wider mb-4">Our story</p>
+          <h1 className="text-5xl font-bold text-white mb-5">About Unicorn Financial Services</h1>
+          <p className="text-white/70 text-xl max-w-2xl mx-auto leading-relaxed">
+            Access to money should open doors, not create more pressure.
           </p>
         </div>
       </section>
 
-      {/* Company Overview */}
-      <section className="py-20 bg-white">
+      {/* Our Story */}
+      <section className="py-24 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
             <div>
-              <h2 className="text-4xl font-bold text-[#0a1628] mb-6">Our Story</h2>
-              <p className="text-[#0a1628]/70 leading-relaxed mb-4">
-                Founded in 2010, Unicorn Financial Services has grown from a small lending office in Sandton to one of South Africa's most trusted financial services providers. We started with a simple belief: that everyone deserves access to fair, transparent, and fast financial solutions.
+              <p className="text-[#2a7a3a] font-semibold text-sm uppercase tracking-wider mb-3">Where we started</p>
+              <h2 className="text-4xl font-bold text-[#0a1628] mb-6">A simple belief.</h2>
+              <p className="text-[#0a1628]/70 leading-relaxed mb-5">
+                We started Unicorn Financial Services with a simple belief: access to money should open doors, not create more pressure.
               </p>
-              <p className="text-[#0a1628]/70 leading-relaxed mb-6">
-                Over the past 14 years, we've helped over 15,000 clients access more than R2 billion in loan funding — from first-time home renovators to established enterprises expanding their operations. Our commitment to integrity and client-first service has made us a household name in responsible lending.
+              <p className="text-[#0a1628]/70 leading-relaxed mb-5">
+                For many people, small amounts of money can make a big difference. Not just to get through the day, but to take a step forward.
               </p>
-              <div className="grid grid-cols-2 gap-4">
+              <p className="text-[#0a1628]/70 leading-relaxed mb-8">
+                That could mean attending an interview, buying stock to sell, or starting something small. We are here to support that journey responsibly, simply, and with respect.
+              </p>
+              <ul className="space-y-3">
                 {[
-                  { value: "15,000+", label: "Happy Clients" },
-                  { value: "R2B+", label: "Loans Issued" },
-                  { value: "14 Years", label: "In Business" },
-                  { value: "50+", label: "Expert Staff" },
-                ].map((s) => (
-                  <div key={s.label} className="bg-[#f8f9fc] rounded-xl p-4">
-                    <div className="text-2xl font-bold text-[#d4a843]">{s.value}</div>
-                    <div className="text-[#0a1628]/60 text-sm">{s.label}</div>
-                  </div>
+                  "Getting to a job interview",
+                  "Buying stock to sell",
+                  "Starting something small",
+                ].map((item) => (
+                  <li key={item} className="flex items-center gap-3 text-[#0a1628]/80">
+                    <CheckCircle className="w-5 h-5 text-[#2a7a3a] shrink-0" />
+                    {item}
+                  </li>
                 ))}
-              </div>
+              </ul>
             </div>
-            <div className="bg-gradient-to-br from-[#0a1628] to-[#122952] rounded-2xl p-10 text-white">
-              <div className="w-16 h-16 rounded-2xl bg-[#d4a843]/20 flex items-center justify-center mb-6">
-                <Users className="w-8 h-8 text-[#d4a843]" />
+
+            <div className="bg-gradient-to-br from-[#0a1628] to-[#122952] rounded-3xl p-10 text-white">
+              <div className="w-14 h-14 rounded-2xl bg-[#d4a843]/20 flex items-center justify-center mb-6">
+                <Users className="w-7 h-7 text-[#d4a843]" />
               </div>
-              <h3 className="text-2xl font-bold mb-4">Registered & Regulated</h3>
-              <p className="text-white/70 leading-relaxed mb-4">
-                Unicorn Financial Services is registered with the National Credit Regulator (NCR) under the National Credit Act, No. 34 of 2005. We operate with full transparency and adhere to all regulations governing responsible lending.
+              <h3 className="text-2xl font-bold mb-4">Registered and Compliant</h3>
+              <p className="text-white/70 leading-relaxed mb-6">
+                Unicorn Financial Services operates under the National Credit Act, No. 34 of 2005. We are committed to responsible lending, full transparency, and treating every client with respect.
               </p>
-              <div className="border-t border-white/10 pt-4 mt-4">
-                <p className="text-white/50 text-sm">NCR Registration: NCRCP12345</p>
-                <p className="text-white/50 text-sm">FSP License: 48123</p>
+              <div className="border-t border-white/10 pt-5">
+                <p className="text-white/50 text-sm">NCR Registration Number: Pending</p>
+                <p className="text-white/50 text-sm mt-1">POPIA Compliant</p>
               </div>
             </div>
           </div>
@@ -65,7 +70,7 @@ export default function About() {
       </section>
 
       {/* Mission & Vision */}
-      <section className="py-20 bg-[#f8f9fc]">
+      <section className="py-24 bg-[#f8f9fc]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             <div className="bg-white rounded-2xl p-8 border border-[#0a1628]/8">
@@ -74,12 +79,12 @@ export default function About() {
               </div>
               <h3 className="text-2xl font-bold text-[#0a1628] mb-4">Our Mission</h3>
               <p className="text-[#0a1628]/70 leading-relaxed">
-                To provide fast, fair, and accessible financial solutions that empower individuals and businesses to achieve their goals, while maintaining the highest standards of ethical lending and customer service.
+                To provide short term financial support that is simple, responsible, and genuinely useful to people who need it most, without adding unnecessary pressure or complexity.
               </p>
               <ul className="mt-5 space-y-2">
-                {["Fair and transparent pricing", "Responsible lending practices", "Client empowerment and education"].map((item) => (
+                {["Fair and transparent pricing", "Responsible lending practices", "Clear communication at every step"].map((item) => (
                   <li key={item} className="flex items-center gap-2 text-sm text-[#0a1628]/70">
-                    <CheckCircle className="w-4 h-4 text-[#d4a843] shrink-0" />
+                    <CheckCircle className="w-4 h-4 text-[#2a7a3a] shrink-0" />
                     {item}
                   </li>
                 ))}
@@ -91,12 +96,12 @@ export default function About() {
               </div>
               <h3 className="text-2xl font-bold text-[#0a1628] mb-4">Our Vision</h3>
               <p className="text-[#0a1628]/70 leading-relaxed">
-                To be South Africa's most trusted and innovative financial services provider — transforming how people access credit, manage debt, and build lasting financial security for themselves and their families.
+                To be the financial partner that everyday South Africans trust, one where applying for help feels straightforward, respectful, and free from judgment or pressure.
               </p>
               <ul className="mt-5 space-y-2">
-                {["Leading financial technology adoption", "Expanding access to underserved communities", "Building long-term client relationships"].map((item) => (
+                {["Building trust through transparency", "Expanding access to those who need it", "Growing with our clients responsibly"].map((item) => (
                   <li key={item} className="flex items-center gap-2 text-sm text-[#0a1628]/70">
-                    <CheckCircle className="w-4 h-4 text-[#d4a843] shrink-0" />
+                    <CheckCircle className="w-4 h-4 text-[#2a7a3a] shrink-0" />
                     {item}
                   </li>
                 ))}
@@ -107,11 +112,12 @@ export default function About() {
       </section>
 
       {/* Why Choose Us */}
-      <section className="py-20 bg-white">
+      <section className="py-24 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <h2 className="text-4xl font-bold text-[#0a1628] mb-4">Why Choose Us</h2>
-            <p className="text-[#0a1628]/60 max-w-xl mx-auto">We set the standard for responsible, transparent, and fast financial services.</p>
+            <p className="text-[#2a7a3a] font-semibold text-sm uppercase tracking-wider mb-3">Why choose us</p>
+            <h2 className="text-4xl font-bold text-[#0a1628] mb-4">What sets us apart.</h2>
+            <p className="text-[#0a1628]/60 max-w-xl mx-auto">We built this service around honesty, simplicity, and respect for the people we serve.</p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {whyUs.map((item) => (
@@ -128,12 +134,12 @@ export default function About() {
       </section>
 
       {/* CTA */}
-      <section className="py-16 bg-gradient-to-r from-[#0a1628] to-[#122952] text-center">
+      <section className="py-20 bg-gradient-to-r from-[#0a1628] to-[#122952] text-center">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-3xl font-bold text-white mb-4">Ready to work with us?</h2>
-          <p className="text-white/70 mb-8">Apply today and experience the Unicorn Financial difference.</p>
-          <Link href="/apply" className="inline-block px-8 py-4 bg-gradient-to-r from-[#d4a843] to-[#f0c255] text-[#0a1628] font-bold rounded-lg hover:shadow-lg transition-all">
-            Apply for a Loan
+          <h2 className="text-3xl font-bold text-white mb-4">Ready to take the next step?</h2>
+          <p className="text-white/70 mb-8 max-w-md mx-auto">Apply when our services open and experience a simpler way to access funds.</p>
+          <Link href="/apply" className="inline-block px-8 py-4 bg-gradient-to-r from-[#d4a843] to-[#f0c255] text-[#0a1628] font-bold rounded-xl hover:shadow-lg transition-all">
+            Apply Now
           </Link>
         </div>
       </section>
