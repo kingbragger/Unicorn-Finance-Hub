@@ -41,10 +41,10 @@ export default function Home() {
         </div>
 
         {/* Text content */}
-        <div className="relative z-10 max-w-7xl mx-auto px-6 sm:px-10 lg:px-12 pt-28 pb-40 w-full">
+        <div className="relative z-10 max-w-7xl mx-auto px-6 sm:px-10 lg:px-12 pt-36 pb-40 w-full">
           <div className="max-w-xl">
-            <div className="mb-6">
-              <img src="/logo.jpg" alt="Unicorn Financial Services" className="h-18 w-auto rounded-xl bg-white p-1 object-contain" style={{height:"72px"}} />
+            <div className="mb-8">
+              <img src="/logo.jpg" alt="Unicorn Financial Services" className="rounded-2xl bg-white object-contain shadow-xl" style={{height:"110px", padding:"8px"}} />
             </div>
             <GoldLine />
             <h1 className="text-5xl sm:text-6xl font-black text-white leading-tight mb-6">
