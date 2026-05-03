@@ -27,7 +27,7 @@ export default function About() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
             <div>
-              <p className="text-[#2a7a3a] font-semibold text-sm uppercase tracking-wider mb-3">Where we started</p>
+              <p className="text-[#5b21b6] font-semibold text-sm uppercase tracking-wider mb-3">Where we started</p>
               <h2 className="text-4xl font-bold text-[#0a1628] mb-6">A simple belief.</h2>
               <p className="text-[#0a1628]/70 leading-relaxed mb-5">
                 We started Unicorn Financial Services with a simple belief: access to money should open doors, not create more pressure.
@@ -45,7 +45,7 @@ export default function About() {
                   "Starting something small",
                 ].map((item) => (
                   <li key={item} className="flex items-center gap-3 text-[#0a1628]/80">
-                    <CheckCircle className="w-5 h-5 text-[#2a7a3a] shrink-0" />
+                    <CheckCircle className="w-5 h-5 text-[#5b21b6] shrink-0" />
                     {item}
                   </li>
                 ))}
@@ -84,7 +84,7 @@ export default function About() {
               <ul className="mt-5 space-y-2">
                 {["Fair and transparent pricing", "Responsible lending practices", "Clear communication at every step"].map((item) => (
                   <li key={item} className="flex items-center gap-2 text-sm text-[#0a1628]/70">
-                    <CheckCircle className="w-4 h-4 text-[#2a7a3a] shrink-0" />
+                    <CheckCircle className="w-4 h-4 text-[#5b21b6] shrink-0" />
                     {item}
                   </li>
                 ))}
@@ -101,7 +101,7 @@ export default function About() {
               <ul className="mt-5 space-y-2">
                 {["Building trust through transparency", "Expanding access to those who need it", "Growing with our clients responsibly"].map((item) => (
                   <li key={item} className="flex items-center gap-2 text-sm text-[#0a1628]/70">
-                    <CheckCircle className="w-4 h-4 text-[#2a7a3a] shrink-0" />
+                    <CheckCircle className="w-4 h-4 text-[#5b21b6] shrink-0" />
                     {item}
                   </li>
                 ))}
@@ -115,7 +115,7 @@ export default function About() {
       <section className="py-24 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <p className="text-[#2a7a3a] font-semibold text-sm uppercase tracking-wider mb-3">Why choose us</p>
+            <p className="text-[#5b21b6] font-semibold text-sm uppercase tracking-wider mb-3">Why choose us</p>
             <h2 className="text-4xl font-bold text-[#0a1628] mb-4">What sets us apart.</h2>
             <p className="text-[#0a1628]/60 max-w-xl mx-auto">We built this service around honesty, simplicity, and respect for the people we serve.</p>
           </div>

@@ -6,8 +6,8 @@ function GreenSwoosh() {
   return (
     <div className="absolute bottom-0 left-0 right-0 overflow-hidden leading-none">
       <svg viewBox="0 0 1440 56" preserveAspectRatio="none" className="w-full h-14 block">
-        <polygon points="0,56 1440,0 1440,56" fill="#1a5c28" />
-        <polygon points="0,56 1440,14 1440,56" fill="#1f6b2e" opacity="0.6" />
+        <polygon points="0,56 1440,0 1440,56" fill="#2e1065" />
+        <polygon points="0,56 1440,14 1440,56" fill="#3b0764" opacity="0.6" />
       </svg>
     </div>
   );
@@ -17,7 +17,7 @@ function GoldLine() {
   return (
     <div className="flex items-center gap-1 mb-5">
       <div className="h-1 w-10 bg-[#d4a843] rounded-full" />
-      <div className="h-1 w-4 bg-[#2a7a3a] rounded-full" />
+      <div className="h-1 w-4 bg-[#5b21b6] rounded-full" />
     </div>
   );
 }
@@ -44,7 +44,7 @@ export default function Home() {
         <div className="relative z-10 max-w-7xl mx-auto px-6 sm:px-10 lg:px-12 pt-36 pb-40 w-full">
           <div className="max-w-xl">
             <div className="mb-8">
-              <img src="/logo.jpg" alt="Unicorn Financial Services" className="rounded-2xl bg-white object-contain shadow-xl" style={{height:"110px", padding:"8px"}} />
+              <img src="/logo.jpg" alt="Unicorn Financial Services" className="rounded-2xl bg-white object-contain shadow-xl" style={{height:"200px", width:"180px", padding:"10px"}} />
             </div>
             <GoldLine />
             <h1 className="text-5xl sm:text-6xl font-black text-white leading-tight mb-6">
@@ -54,7 +54,7 @@ export default function Home() {
             <p className="text-white/75 text-lg leading-relaxed mb-5">
               Life happens. Unexpected costs, opportunities, or moments where you just need a little support.
             </p>
-            <p className="text-[#4caf6e] font-semibold text-base mb-10 leading-relaxed">
+            <p className="text-[#a78bfa] font-semibold text-base mb-10 leading-relaxed">
               We're here to help you take that next step, simply and responsibly.
             </p>
             <div className="flex flex-wrap gap-4">
@@ -107,7 +107,7 @@ export default function Home() {
               <GoldLine />
               <h2 className="text-5xl sm:text-6xl font-black text-white leading-tight mb-8">
                 A small amount can{" "}
-                <span className="text-[#4caf6e]">open</span>{" "}
+                <span className="text-[#a78bfa]">open</span>{" "}
                 big doors.
               </h2>
               <div className="space-y-5 mb-8">
@@ -117,16 +117,16 @@ export default function Home() {
                   { icon: Target, text: "That one step you've been waiting to take." },
                 ].map((item) => (
                   <div key={item.text} className="flex items-center gap-4">
-                    <div className="w-10 h-10 rounded-full bg-[#2a7a3a]/30 border border-[#2a7a3a]/50 flex items-center justify-center shrink-0">
-                      <item.icon className="w-5 h-5 text-[#4caf6e]" />
+                    <div className="w-10 h-10 rounded-full bg-[#5b21b6]/30 border border-[#5b21b6]/50 flex items-center justify-center shrink-0">
+                      <item.icon className="w-5 h-5 text-[#a78bfa]" />
                     </div>
                     <span className="text-white/80 font-medium">{item.text}</span>
                   </div>
                 ))}
               </div>
               <div className="flex items-center gap-3 pt-6 border-t border-white/10">
-                <Users className="w-5 h-5 text-[#4caf6e] shrink-0" />
-                <span className="text-[#4caf6e] font-semibold">Sometimes it starts small.</span>
+                <Users className="w-5 h-5 text-[#a78bfa] shrink-0" />
+                <span className="text-[#a78bfa] font-semibold">Sometimes it starts small.</span>
               </div>
             </div>
 
@@ -158,7 +158,7 @@ export default function Home() {
               />
               <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-[#0a1628]/80 to-transparent p-8">
                 <div className="flex items-center gap-3">
-                  <ShieldCheck className="w-6 h-6 text-[#4caf6e]" />
+                  <ShieldCheck className="w-6 h-6 text-[#a78bfa]" />
                   <span className="text-white font-bold">We believe in keeping things <span className="text-[#d4a843]">simple and transparent.</span></span>
                 </div>
               </div>
@@ -189,7 +189,7 @@ export default function Home() {
                   },
                 ].map((item) => (
                   <div key={item.title} className="flex items-start gap-5">
-                    <div className="w-12 h-12 rounded-2xl bg-[#2a7a3a] flex items-center justify-center shrink-0 shadow-lg shadow-[#2a7a3a]/20">
+                    <div className="w-12 h-12 rounded-2xl bg-[#5b21b6] flex items-center justify-center shrink-0 shadow-lg shadow-[#5b21b6]/20">
                       <item.icon className="w-6 h-6 text-white" />
                     </div>
                     <div>
@@ -219,13 +219,13 @@ export default function Home() {
               <GoldLine />
               <h2 className="text-6xl sm:text-7xl font-black leading-none mb-8">
                 <span className="text-white block">Simple.</span>
-                <span className="text-[#4caf6e] block">Clear.</span>
+                <span className="text-[#a78bfa] block">Clear.</span>
                 <span className="text-white block">Designed</span>
                 <span className="text-[#d4a843] block">for you.</span>
               </h2>
 
               <p className="text-white/70 mb-5 font-semibold">Access funds from</p>
-              <div className="inline-flex items-center gap-3 px-6 py-3 rounded-xl bg-[#2a7a3a] border border-[#4caf6e]/30 self-start mb-10">
+              <div className="inline-flex items-center gap-3 px-6 py-3 rounded-xl bg-[#5b21b6] border border-[#a78bfa]/30 self-start mb-10">
                 <span className="text-white font-black text-2xl">R500 to R2000</span>
               </div>
 
@@ -237,7 +237,7 @@ export default function Home() {
                 ].map((item) => (
                   <div key={item.label} className="text-center">
                     <div className="w-10 h-10 rounded-xl bg-white/8 border border-white/10 flex items-center justify-center mx-auto mb-2">
-                      <item.icon className="w-5 h-5 text-[#4caf6e]" />
+                      <item.icon className="w-5 h-5 text-[#a78bfa]" />
                     </div>
                     <p className="text-white/60 text-xs leading-tight">{item.label}</p>
                   </div>
@@ -287,7 +287,7 @@ export default function Home() {
             <GoldLine />
             <h2 className="text-6xl sm:text-7xl lg:text-8xl font-black leading-none mb-10">
               <span className="text-white block">Start Small.</span>
-              <span className="text-[#4caf6e] block">Growing</span>
+              <span className="text-[#a78bfa] block">Growing</span>
               <span className="text-[#d4a843] block">With You.</span>
             </h2>
 
@@ -298,7 +298,7 @@ export default function Home() {
                 { icon: TrendingUp, label: "One opportunity." },
               ].map((item) => (
                 <div key={item.label} className="flex items-center gap-2">
-                  <item.icon className="w-5 h-5 text-[#4caf6e]" />
+                  <item.icon className="w-5 h-5 text-[#a78bfa]" />
                   <span className="text-white/80 font-semibold">{item.label}</span>
                 </div>
               ))}

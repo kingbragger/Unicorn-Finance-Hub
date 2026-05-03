@@ -37,7 +37,7 @@ export default function Services() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
             <div>
-              <p className="text-[#2a7a3a] font-semibold text-sm uppercase tracking-wider mb-3">Short term loans</p>
+              <p className="text-[#5b21b6] font-semibold text-sm uppercase tracking-wider mb-3">Short term loans</p>
               <h2 className="text-4xl font-bold text-[#0a1628] mb-5">Access R500 to R2000</h2>
               <p className="text-[#0a1628]/70 leading-relaxed mb-6">
                 Our short term loan product is built for people who need a small amount of financial support to move forward. Whether it is covering travel costs, buying supplies, or bridging a short gap, we assess what works for you and provide a clear, agreed repayment plan before you commit.
@@ -52,7 +52,7 @@ export default function Services() {
                   "Funds paid directly to you if approved",
                 ].map((item) => (
                   <div key={item} className="flex items-center gap-3">
-                    <CheckCircle className="w-5 h-5 text-[#2a7a3a] shrink-0" />
+                    <CheckCircle className="w-5 h-5 text-[#5b21b6] shrink-0" />
                     <span className="text-[#0a1628]/80 text-sm">{item}</span>
                   </div>
                 ))}
@@ -105,7 +105,7 @@ export default function Services() {
       <section className="py-24 bg-[#f8f9fc]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <p className="text-[#2a7a3a] font-semibold text-sm uppercase tracking-wider mb-3">Who it is for</p>
+            <p className="text-[#5b21b6] font-semibold text-sm uppercase tracking-wider mb-3">Who it is for</p>
             <h2 className="text-4xl font-bold text-[#0a1628] mb-4">Designed for people with a source of income.</h2>
             <p className="text-[#0a1628]/60 max-w-xl mx-auto leading-relaxed">We assess affordability, not just credit scores. If you have income, we can assess what is manageable for you.</p>
           </div>
@@ -117,7 +117,7 @@ export default function Services() {
               "SASSA beneficiaries",
             ].map((item) => (
               <div key={item} className="bg-white rounded-2xl p-6 border border-[#0a1628]/8 text-center hover:border-[#d4a843]/30 hover:shadow-md transition-all">
-                <CheckCircle className="w-7 h-7 text-[#2a7a3a] mx-auto mb-3" />
+                <CheckCircle className="w-7 h-7 text-[#5b21b6] mx-auto mb-3" />
                 <p className="font-medium text-[#0a1628] text-sm leading-relaxed">{item}</p>
               </div>
             ))}
@@ -130,7 +130,7 @@ export default function Services() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
             <div>
-              <p className="text-[#2a7a3a] font-semibold text-sm uppercase tracking-wider mb-3">Full disclosure</p>
+              <p className="text-[#5b21b6] font-semibold text-sm uppercase tracking-wider mb-3">Full disclosure</p>
               <h2 className="text-4xl font-bold text-[#0a1628] mb-5">You will always see everything before you confirm.</h2>
               <p className="text-[#0a1628]/70 leading-relaxed mb-6">
                 Before you accept any offer, we display a complete breakdown of all costs. You must confirm this before your application continues. There are no hidden additions after the fact.
@@ -138,7 +138,7 @@ export default function Services() {
               <div className="grid grid-cols-2 gap-3">
                 {complianceItems.map((item) => (
                   <div key={item} className="flex items-center gap-2 text-sm text-[#0a1628]/80">
-                    <CheckCircle className="w-4 h-4 text-[#2a7a3a] shrink-0" />
+                    <CheckCircle className="w-4 h-4 text-[#5b21b6] shrink-0" />
                     {item}
                   </div>
                 ))}
