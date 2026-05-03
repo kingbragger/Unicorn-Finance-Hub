@@ -77,7 +77,8 @@ export function Footer() {
                 <Clock className="w-4 h-4 mt-0.5 text-[#d4a843] shrink-0" />
                 <div>
                   <div className="text-white/50 text-xs mb-0.5">Operating hours</div>
-                  <span className="text-white/50 italic">Coming soon</span>
+                  <span className="text-white/70">09:00 to 17:00, Mon to Sat</span>
+                  <div className="text-white/40 text-xs mt-0.5">Closed on public holidays</div>
                 </div>
               </li>
             </ul>

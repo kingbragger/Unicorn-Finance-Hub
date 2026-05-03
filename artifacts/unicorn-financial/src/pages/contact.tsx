@@ -62,7 +62,7 @@ export default function Contact() {
                 {[
                   { icon: MessageCircle, title: "WhatsApp", value: "Coming soon", sub: "We will share this before launch" },
                   { icon: Mail, title: "Email", value: "Coming soon", sub: "We will share this before launch" },
-                  { icon: Clock, title: "Operating Hours", value: "Coming soon", sub: "We will confirm our hours before launch" },
+                  { icon: Clock, title: "Operating Hours", value: "09:00 to 17:00, Mon to Sat", sub: "Closed on public holidays" },
                 ].map((item) => (
                   <div key={item.title} className="flex items-start gap-4">
                     <div className="w-10 h-10 rounded-xl bg-[#d4a843]/10 flex items-center justify-center shrink-0">
