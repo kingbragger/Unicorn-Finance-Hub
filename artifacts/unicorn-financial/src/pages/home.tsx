@@ -55,7 +55,7 @@ export default function Home() {
               Life happens. Unexpected costs, opportunities, or moments where you just need a little support.
             </p>
             <p className="text-[#4caf6e] font-semibold text-base mb-10 leading-relaxed">
-              We're here to help you take that next step — simply and responsibly.
+              We're here to help you take that next step, simply and responsibly.
             </p>
             <div className="flex flex-wrap gap-4">
               <Link
@@ -168,7 +168,7 @@ export default function Home() {
             <div>
               <GoldLine />
               <h2 className="text-4xl sm:text-5xl font-black text-[#0a1628] leading-tight mb-10">
-                Before you take any short-term loan:
+                Before you take any short term loan:
               </h2>
               <div className="space-y-6">
                 {[

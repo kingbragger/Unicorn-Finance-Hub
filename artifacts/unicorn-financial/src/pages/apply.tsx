@@ -180,8 +180,8 @@ export default function Apply() {
                     className="w-full px-4 py-3 rounded-lg border border-[#0a1628]/20 focus:outline-none focus:ring-2 focus:ring-[#d4a843] focus:border-transparent bg-white"
                   >
                     <option value="">Select employment status</option>
-                    <option value="employed">Employed (Full-time / Part-time)</option>
-                    <option value="self-employed">Self-Employed</option>
+                    <option value="employed">Employed</option>
+                    <option value="self-employed">Self Employed</option>
                     <option value="unemployed">Unemployed</option>
                     <option value="student">Student</option>
                     <option value="retired">Retired</option>

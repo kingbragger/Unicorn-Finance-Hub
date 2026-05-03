@@ -358,7 +358,7 @@ export default function AdminDashboard() {
         {/* Selected Application Detail Panel */}
         {selectedApplication && activeTab === "applications" && (
           <div className="mt-6 bg-white rounded-xl p-6 border border-[#0a1628]/5 shadow-sm">
-            <h3 className="font-bold text-[#0a1628] text-lg mb-4">Application Details — {selectedApplication.fullName}</h3>
+            <h3 className="font-bold text-[#0a1628] text-lg mb-4">Application Details: {selectedApplication.fullName}</h3>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
               {[
                 { label: "Full Name", value: selectedApplication.fullName },
