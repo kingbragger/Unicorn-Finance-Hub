@@ -98,7 +98,10 @@ export function Footer() {
 
         <div className="flex flex-col sm:flex-row justify-between items-center gap-3 text-xs text-white/40">
           <p>© {new Date().getFullYear()} Unicorn Financial Services. All rights reserved.</p>
-          <p>NCR Registration Number: Pending | POPIA Compliant</p>
+          <div className="flex items-center gap-4">
+            <p>NCR Registration Number: Pending | POPIA Compliant</p>
+            <Link href="/admin/login" className="text-white/20 hover:text-white/50 transition-colors">Staff Login</Link>
+          </div>
         </div>
       </div>
     </footer>
