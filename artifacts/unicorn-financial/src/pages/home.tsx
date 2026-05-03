@@ -44,7 +44,7 @@ export default function Home() {
         <div className="relative z-10 max-w-7xl mx-auto px-6 sm:px-10 lg:px-12 pt-28 pb-40 w-full">
           <div className="max-w-xl">
             <div className="mb-6">
-              <img src="/logo.jpg" alt="Unicorn Financial Services" className="h-14 w-auto rounded-xl bg-white p-1 object-contain" />
+              <img src="/logo.jpg" alt="Unicorn Financial Services" className="h-18 w-auto rounded-xl bg-white p-1 object-contain" style={{height:"72px"}} />
             </div>
             <GoldLine />
             <h1 className="text-5xl sm:text-6xl font-black text-white leading-tight mb-6">
@@ -282,7 +282,7 @@ export default function Home() {
         <div className="relative z-10 max-w-7xl mx-auto px-6 sm:px-10 lg:px-12 py-28 w-full">
           <div className="max-w-2xl">
             <div className="mb-8">
-              <img src="/logo.jpg" alt="Unicorn Financial Services" className="h-14 w-auto rounded-xl bg-white p-1 object-contain" />
+              <img src="/logo.jpg" alt="Unicorn Financial Services" className="h-18 w-auto rounded-xl bg-white p-1 object-contain" style={{height:"72px"}} />
             </div>
             <GoldLine />
             <h2 className="text-6xl sm:text-7xl lg:text-8xl font-black leading-none mb-10">
