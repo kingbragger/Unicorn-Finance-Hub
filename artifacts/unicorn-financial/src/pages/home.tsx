@@ -33,8 +33,8 @@ export default function Home() {
         {/* Photo right half */}
         <div className="absolute inset-y-0 right-0 w-full lg:w-1/2">
           <img
-            src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=900&q=80"
-            alt="Woman looking forward with confidence"
+            src="https://images.unsplash.com/photo-1561406636-b80293969660?auto=format&fit=crop&w=900&q=80"
+            alt="South African woman looking forward with confidence"
             className="w-full h-full object-cover object-center"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-[#0a1628] via-[#0a1628]/70 to-transparent lg:via-[#0a1628]/40" />
@@ -133,8 +133,8 @@ export default function Home() {
             {/* Photo right */}
             <div className="relative hidden lg:block">
               <img
-                src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=80"
-                alt="Confident young man ready for opportunity"
+                src="https://images.unsplash.com/photo-1605602517387-ec78b947335e?auto=format&fit=crop&w=800&q=80"
+                alt="South African man ready for opportunity"
                 className="absolute inset-0 w-full h-full object-cover object-center"
               />
               <div className="absolute inset-0 bg-gradient-to-l from-transparent via-[#0d1f3c]/20 to-[#0d1f3c]/80" />
@@ -152,8 +152,8 @@ export default function Home() {
             {/* Photo left */}
             <div className="relative rounded-3xl overflow-hidden aspect-[4/5] hidden lg:block shadow-2xl">
               <img
-                src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=800&q=80"
-                alt="Woman reviewing loan terms carefully"
+                src="https://images.pexels.com/photos/5668879/pexels-photo-5668879.jpeg?auto=compress&cs=tinysrgb&w=800&q=80"
+                alt="South African woman reviewing loan documents on laptop"
                 className="w-full h-full object-cover object-top"
               />
               <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-[#0a1628]/80 to-transparent p-8">
@@ -256,8 +256,8 @@ export default function Home() {
             {/* Photo right */}
             <div className="relative hidden lg:block">
               <img
-                src="https://images.unsplash.com/photo-1522529599102-193c0d76b5b6?auto=format&fit=crop&w=800&q=80"
-                alt="Man smiling while using phone for loan application"
+                src="https://images.unsplash.com/photo-1680762556240-14bf288eb05e?auto=format&fit=crop&w=800&q=80"
+                alt="Person holding cash after loan approval"
                 className="absolute inset-0 w-full h-full object-cover object-center"
               />
               <div className="absolute inset-0 bg-gradient-to-l from-transparent to-[#0a1628]/70" />
@@ -272,8 +272,8 @@ export default function Home() {
         {/* Full bg photo */}
         <div className="absolute inset-0">
           <img
-            src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=1600&q=80"
-            alt="Person standing at sunrise - new beginnings"
+            src="https://images.pexels.com/photos/14081797/pexels-photo-14081797.jpeg?auto=compress&cs=tinysrgb&w=1600&q=80"
+            alt="Cape Town Table Mountain South Africa"
             className="w-full h-full object-cover object-center"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-[#0a1628]/95 via-[#0a1628]/80 to-[#0a1628]/50" />
