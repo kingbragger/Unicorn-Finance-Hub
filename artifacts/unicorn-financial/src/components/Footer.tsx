@@ -15,7 +15,8 @@ export function Footer() {
             <p className="text-sm leading-relaxed mb-3">
               Start Small. Growing With You.
             </p>
-            <p className="text-xs text-white/40">NCR Registration Number: Pending</p>
+            <p className="text-xs text-white/40">Company Reg: 2024/083523/07</p>
+            <p className="text-xs text-white/40 mt-1">NCR Registration Number: Pending</p>
           </div>
 
           {/* Quick Links */}
@@ -63,7 +64,7 @@ export function Footer() {
                 <MessageCircle className="w-4 h-4 mt-0.5 text-[#d4a843] shrink-0" />
                 <div>
                   <div className="text-white/50 text-xs mb-0.5">WhatsApp</div>
-                  <span className="text-white/50 italic">Coming soon</span>
+                  <a href="https://wa.me/27762527259" target="_blank" rel="noopener noreferrer" className="text-white/70 hover:text-[#d4a843] transition-colors">076 252 7259</a>
                 </div>
               </li>
               <li className="flex items-start gap-3">
