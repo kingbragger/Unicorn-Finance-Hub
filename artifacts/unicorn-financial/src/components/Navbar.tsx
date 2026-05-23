@@ -7,6 +7,7 @@ const navLinks = [
   { href: "/", label: "Home" },
   { href: "/about", label: "About Us" },
   { href: "/services", label: "Services" },
+  { href: "/funeral-cover", label: "Funeral Cover" },
   { href: "/apply", label: "Apply Now" },
   { href: "/contact", label: "Contact" },
 ];

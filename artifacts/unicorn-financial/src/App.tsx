@@ -18,6 +18,7 @@ import ResetPassword from "@/pages/reset-password";
 import AdminLogin from "@/pages/admin/login";
 import AdminSetup from "@/pages/admin/setup";
 import AdminDashboard from "@/pages/admin/dashboard";
+import FuneralCover from "@/pages/funeral-cover";
 import NotFound from "@/pages/not-found";
 
 const queryClient = new QueryClient({
@@ -82,6 +83,9 @@ function Router() {
       </Route>
       <Route path="/reset-password">
         <PublicLayout><ResetPassword /></PublicLayout>
+      </Route>
+      <Route path="/funeral-cover">
+        <PublicLayout><FuneralCover /></PublicLayout>
       </Route>
       <Route path="/admin/setup">
         <AdminSetup />
