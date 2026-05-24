@@ -60,7 +60,7 @@ export default function Contact() {
 
               <div className="space-y-6 mb-10">
                 {[
-                  { icon: MessageCircle, title: "WhatsApp", value: "Coming soon", sub: "We will share this before launch" },
+                  { icon: MessageCircle, title: "WhatsApp", value: "076 252 7259", sub: "Chat with us on WhatsApp", href: "https://wa.me/27762527259" },
                   { icon: Mail, title: "Email", value: "Coming soon", sub: "We will share this before launch" },
                   { icon: Clock, title: "Operating Hours", value: "09:00 to 17:00, Mon to Sat", sub: "Closed on public holidays" },
                 ].map((item) => (
@@ -70,7 +70,11 @@ export default function Contact() {
                     </div>
                     <div>
                       <div className="font-semibold text-[#0a1628]">{item.title}</div>
-                      <div className="text-[#0a1628]/50 text-sm italic">{item.value}</div>
+                      {item.href ? (
+                        <a href={item.href} target="_blank" rel="noopener noreferrer" className="text-[#5b21b6] text-sm font-medium hover:underline">{item.value}</a>
+                      ) : (
+                        <div className="text-[#0a1628]/50 text-sm italic">{item.value}</div>
+                      )}
                       <div className="text-[#0a1628]/40 text-xs mt-0.5">{item.sub}</div>
                     </div>
                   </div>
