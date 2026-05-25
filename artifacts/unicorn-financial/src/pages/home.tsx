@@ -41,44 +41,59 @@ export default function Home() {
         </div>
 
         {/* Text content */}
-        <div className="relative z-10 max-w-7xl mx-auto px-6 sm:px-10 lg:px-12 pt-36 pb-40 w-full">
+        <div className="relative z-10 max-w-7xl mx-auto px-6 sm:px-10 lg:px-12 pt-28 sm:pt-36 pb-10 sm:pb-16 lg:pb-40 w-full">
           <div className="max-w-xl">
-            <div className="mb-8">
-              <img src="/logo.jpg" alt="Unicorn Financial Services" className="rounded-2xl bg-white object-contain shadow-xl" style={{height:"200px", width:"180px", padding:"10px"}} />
+            <div className="mb-6 sm:mb-8">
+              <img src="/logo.jpg" alt="Unicorn Financial Services" className="rounded-2xl bg-white object-contain shadow-xl" style={{height:"120px", width:"108px", padding:"8px"}} />
             </div>
             <GoldLine />
-            <h1 className="text-5xl sm:text-6xl font-black text-white leading-tight mb-6">
+            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black text-white leading-tight mb-5">
               Sometimes all you need is{" "}
               <span className="text-[#d4a843]">a small push forward.</span>
             </h1>
-            <p className="text-white/75 text-lg leading-relaxed mb-5">
+            <p className="text-white/75 text-base sm:text-lg leading-relaxed mb-4">
               Life happens. Unexpected costs, opportunities, or moments where you just need a little support.
             </p>
-            <p className="text-[#a78bfa] font-semibold text-base mb-10 leading-relaxed">
+            <p className="text-[#a78bfa] font-semibold text-sm sm:text-base mb-8 leading-relaxed">
               We're here to help you take that next step, simply and responsibly.
             </p>
-            <div className="flex flex-wrap gap-4">
+            <div className="flex flex-wrap gap-3 sm:gap-4">
               <Link
                 href={isUserAuthenticated ? "/apply" : "/signup"}
-                className="flex items-center gap-2 px-8 py-4 bg-gradient-to-r from-[#d4a843] to-[#f0c255] text-[#0a1628] font-black rounded-xl hover:shadow-xl hover:shadow-[#d4a843]/25 transition-all text-base"
+                className="flex items-center gap-2 px-6 sm:px-8 py-3 sm:py-4 bg-gradient-to-r from-[#d4a843] to-[#f0c255] text-[#0a1628] font-black rounded-xl hover:shadow-xl hover:shadow-[#d4a843]/25 transition-all text-sm sm:text-base"
               >
                 Apply
                 <ArrowRight className="w-5 h-5" />
               </Link>
               <a
                 href="#how-it-works"
-                className="flex items-center gap-2 px-8 py-4 border-2 border-white/25 text-white rounded-xl hover:border-white/50 hover:bg-white/5 transition-all text-base font-semibold"
+                className="flex items-center gap-2 px-6 sm:px-8 py-3 sm:py-4 border-2 border-white/25 text-white rounded-xl hover:border-white/50 hover:bg-white/5 transition-all text-sm sm:text-base font-semibold"
               >
                 How it works
               </a>
             </div>
+
+            {/* Stats — inline on mobile, absolute on large screens */}
+            <div className="mt-10 flex flex-wrap gap-6 sm:gap-10 lg:hidden">
+              {[
+                { value: "R500", label: "Minimum" },
+                { value: "R2000", label: "Maximum" },
+                { value: "100%", label: "Transparent" },
+                { value: "NCR", label: "Reg. Pending" },
+              ].map((s) => (
+                <div key={s.label}>
+                  <div className="text-xl font-black text-[#d4a843]">{s.value}</div>
+                  <div className="text-white/50 text-xs">{s.label}</div>
+                </div>
+              ))}
+            </div>
           </div>
         </div>
 
-        {/* Stats bar */}
-        <div className="absolute bottom-14 left-0 right-0 z-10">
+        {/* Stats bar — desktop only (absolute) */}
+        <div className="absolute bottom-14 left-0 right-0 z-10 hidden lg:block">
           <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12">
-            <div className="flex flex-wrap gap-6 sm:gap-10">
+            <div className="flex flex-wrap gap-10">
               {[
                 { value: "R500", label: "Minimum" },
                 { value: "R2000", label: "Maximum" },
@@ -229,17 +244,17 @@ export default function Home() {
                 <span className="text-white font-black text-2xl">R500 to R2000</span>
               </div>
 
-              <div className="grid grid-cols-3 gap-5 mb-10">
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-10">
                 {[
                   { icon: ReceiptText, label: "Clear repayment upfront" },
-                  { icon: Moon, label: "Short-term options" },
+                  { icon: Moon, label: "Short term options" },
                   { icon: ShieldCheck, label: "Built for real needs" },
                 ].map((item) => (
-                  <div key={item.label} className="text-center">
-                    <div className="w-10 h-10 rounded-xl bg-white/8 border border-white/10 flex items-center justify-center mx-auto mb-2">
+                  <div key={item.label} className="flex sm:flex-col items-center sm:items-center gap-3 sm:gap-0 bg-white/5 rounded-xl px-4 py-3 sm:py-4 sm:text-center">
+                    <div className="w-10 h-10 rounded-xl bg-white/8 border border-white/10 flex items-center justify-center shrink-0 sm:mx-auto sm:mb-2">
                       <item.icon className="w-5 h-5 text-[#a78bfa]" />
                     </div>
-                    <p className="text-white/60 text-xs leading-tight">{item.label}</p>
+                    <p className="text-white/70 text-sm leading-tight font-medium">{item.label}</p>
                   </div>
                 ))}
               </div>
